@@ -1,4 +1,3 @@
-/* Clean Modern Register Page Styles - Dark Theme */
 .register-container {
   min-height: 100vh;
   height: 100vh;
@@ -11,7 +10,6 @@
   overflow: hidden;
 }
 
-/* Refined Background Animation */
 .animated-background {
   position: absolute;
   top: 0;
